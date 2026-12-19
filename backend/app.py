@@ -104,11 +104,12 @@ PROFILE = {
             "title": "Cycle d’ingénieur – 1re année",
             "institution": "Université Sesame",
             "period": "2026 – Présent",
-            "description": "Projet de fin d’études : conception et développement d’une plateforme de Business Intelligence intégrant des modules d’Intelligence Artificielle.",
+            "description": "Première année du cycle d’ingénieur à l’Université Sesame.",
         },
         {
             "title": "Licence en Business Computing",
             "institution": "IT Business School (ITBS)",
+            "description": "Projet de fin d’études : conception et développement d’une plateforme de Business Intelligence intégrant des modules d’Intelligence Artificielle.",
         },
         {
             "title": "Data Integration & ETL avec Talend",
@@ -118,10 +119,12 @@ PROFILE = {
         {
             "title": "Database Design",
             "institution": "Certification / examen final",
+            "description": "Évaluation finale des connaissances en conception de bases de données.",
         },
         {
             "title": "Oracle Certified Foundations Associate",
             "institution": "Certification Oracle",
+            "description": "Certification Oracle validant un socle de connaissances fondamentales sur les technologies Oracle.",
         },
     ],
 }

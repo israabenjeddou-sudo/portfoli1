@@ -120,7 +120,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .education-item > span:first-child { color: var(--orange); font: 10px var(--mono); }
 .education-item h3 { margin: 0; font-size: 14px; font-weight: 500; }
 .education-item .education-institution { margin: 7px 0 0; color: var(--muted); font-size: 11px; }
-.education-item .education-description { margin: 10px 0 0; max-width: 700px; color: #626963; font-size: 12px; line-height: 1.7; }
+.education-item .education-description { margin: 0 0 8px; max-width: 700px; color: #626963; font-size: 12px; line-height: 1.7; }
 .education-arrow { color: var(--muted); font-size: 13px; text-align: right; padding-top: 2px; }
 .contact-section { background: var(--ink); color: var(--paper); }
 .contact-layout { display: grid; grid-template-columns: 1fr .75fr; gap: 100px; padding-top: 90px; padding-bottom: 96px; }

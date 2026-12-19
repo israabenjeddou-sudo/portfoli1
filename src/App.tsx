@@ -195,9 +195,9 @@ function App() {
               <article className="education-item" key={item.title}>
                 <span>0{index + 1}</span>
                 <div>
+                  {item.description && <p className="education-description">{item.description}</p>}
                   <h3>{item.title}</h3>
                   <p className="education-institution">{item.institution}{item.period ? ` · ${item.period}` : ""}</p>
-                  {item.description && <p className="education-description">{item.description}</p>}
                 </div>
                 <span className="education-arrow" aria-hidden="true">↗</span>
               </article>
