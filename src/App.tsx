@@ -83,6 +83,16 @@ function App() {
               <a className="button button-dark" href={`mailto:${profile.email}?subject=${encodeURIComponent("Opportunité professionnelle")}`}>Échanger sur une opportunité <span aria-hidden="true">↗</span></a>
               <a className="hero-project-link" href="#projet">Voir mon projet PFE <span aria-hidden="true">↓</span></a>
             </div>
+            <div className="hero-contact-details" aria-label="Coordonnées directes">
+              <a href={`mailto:${profile.email}`}>
+                <span>E-mail</span>
+                <strong>{profile.email}</strong>
+              </a>
+              <a href={`tel:${profile.phone}`}>
+                <span>Téléphone</span>
+                <strong>{profile.phone}</strong>
+              </a>
+            </div>
           </div>
           <div className="hero-aside" aria-label="Profil">
             <div className="portrait-card">
