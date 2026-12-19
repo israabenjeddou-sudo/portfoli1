@@ -75,10 +75,14 @@ function App() {
       <main>
         <section className="hero section-wrap" id="accueil">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="status-dot" /> Portfolio professionnel <span className="eyebrow-divider">/</span> Tunisie</p>
+            <p className="eyebrow"><span className="status-dot" /> Disponible dès maintenant <span className="eyebrow-divider">/</span> Tunisie</p>
             <h1>Benjeddou<br /><span>Israa</span><sup>01</sup></h1>
-            <p className="hero-intro">Business Computing · BI/IA</p>
-            <a className="button button-dark" href="#a-propos">Découvrir mon profil <span aria-hidden="true">↓</span></a>
+            <p className="hero-intro">Business Intelligence · Data Analytics · IA</p>
+            <p className="hero-target">Ouverte à un stage, une alternance ou un poste dans ces domaines.</p>
+            <div className="hero-actions">
+              <a className="button button-dark" href={`mailto:${profile.email}?subject=${encodeURIComponent("Opportunité professionnelle")}`}>Échanger sur une opportunité <span aria-hidden="true">↗</span></a>
+              <a className="hero-project-link" href="#projet">Voir mon projet PFE <span aria-hidden="true">↓</span></a>
+            </div>
           </div>
           <div className="hero-aside" aria-label="Profil">
             <div className="portrait-card">
@@ -102,11 +106,28 @@ function App() {
         <section className="section-wrap about section-pad" id="a-propos">
           <SectionHeading number="01" title="À propos" kicker="Quelques mots" />
           <div className="about-content">
-            <p className="statement">Études & expériences.<br /><em>Parcours BI/IA.</em></p>
+            <p className="statement">Des données brutes<br /><em>à la décision.</em></p>
             <div className="about-detail">
               <p>{profile.about}</p>
               <div className="location-line"><span className="pin" aria-hidden="true">⌖</span>{profile.location}</div>
             </div>
+          </div>
+          <div className="about-highlights">
+            <article>
+              <span>01 / INTÉGRATION</span>
+              <h3>Structurer les données</h3>
+              <p>Nettoyage, transformation et intégration avec Python, SQL, MySQL et Talend.</p>
+            </article>
+            <article>
+              <span>02 / BUSINESS INTELLIGENCE</span>
+              <h3>Éclairer les décisions</h3>
+              <p>Modélisation de données et tableaux de bord Power BI pour suivre les indicateurs clés.</p>
+            </article>
+            <article>
+              <span>03 / INTELLIGENCE ARTIFICIELLE</span>
+              <h3>Explorer des cas d’usage IA</h3>
+              <p>Expériences en détection d’anomalies, Machine Learning et traitement du langage (NLP).</p>
+            </article>
           </div>
         </section>
 
@@ -193,6 +214,10 @@ function App() {
               <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}<span aria-hidden="true">↗</span></a>
               <a className="contact-phone" href={`tel:${profile.phone}`}>{profile.phone}</a>
               <p className="contact-location">{profile.location}</p>
+              <div className="social-links">
+                <a href="https://www.linkedin.com/in/israa-benjeddou-758b11367" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/israabenjeddou-sudo" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
             <form className="contact-form" onSubmit={handleSubmit}>
               <label htmlFor="name">Votre nom</label>
