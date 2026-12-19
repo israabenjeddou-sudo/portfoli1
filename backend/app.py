@@ -63,8 +63,8 @@ PROFILE = {
         },
         {
             "title": "Stagiaire BI & Data Analytics",
+            "organization": "Focus Corporation",
             "topic": "API REST · aide à la décision",
-            "location": "Korba, Tunisie",
             "period": "Juin 2025 – Août 2025",
             "description": [
                 "Développement d’API REST avec Flask pour assurer la communication entre les applications et les sources de données.",

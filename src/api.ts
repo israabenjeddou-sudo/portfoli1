@@ -32,8 +32,8 @@ const STATIC_PROFILE: Profile = {
     },
     {
       title: "Stagiaire BI & Data Analytics",
+      organization: "Focus Corporation",
       topic: "API REST · aide à la décision",
-      location: "Korba, Tunisie",
       period: "Juin 2025 – Août 2025",
       description: ["Développement d’API REST avec Flask pour assurer la communication entre les applications et les sources de données.", "Participation à la mise en place d’une solution décisionnelle basée sur la BI et la Data Analytics."],
       technologies: ["Python", "SQL", "Power BI", "Flask", "HTML", "CSS", "JavaScript", "Git"],
