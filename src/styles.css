@@ -22,7 +22,8 @@ button, input, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 ::selection { color: var(--paper); background: var(--green); }
 .section-wrap { width: min(1160px, calc(100% - 96px)); margin-inline: auto; }
-.site-header { height: 82px; padding: 0 max(48px, calc((100% - 1160px) / 2)); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 20; height: 82px; padding: 0 max(48px, calc((100% - 1160px) / 2)); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); background: var(--paper); }
+main section[id] { scroll-margin-top: 100px; }
 .wordmark { font-weight: 700; font-size: 23px; letter-spacing: -2px; }
 .wordmark span { color: var(--orange); }
 .site-header nav { display: flex; align-items: center; gap: 29px; }
@@ -174,6 +175,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 @media (max-width: 640px) {
   .section-wrap { width: calc(100% - 40px); }
+  main section[id] { scroll-margin-top: 125px; }
   .site-header { height: 68px; padding: 0 20px; }
   .site-header { min-height: 68px; height: auto; flex-wrap: wrap; padding-top: 15px; }
   .site-header nav { display: flex; order: 3; flex-basis: 100%; gap: 20px; overflow-x: auto; padding: 12px 0 11px; scrollbar-width: none; }
